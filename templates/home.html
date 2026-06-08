@@ -1,0 +1,525 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="minimalist-hero">
+    <div class="hero-tint-overlay">
+        <div class="hero-wrapper">
+            
+            <div class="hero-content-block">
+                <!-- Accent Line & Brand Tag as seen in image_0df6a6.jpg -->
+                
+                
+                <!-- Main Headings -->
+                <h1 class="minimal-title">Zoho Implementation, AI & Digital Solutions for Businesses</h1>
+                <p class="minimal-subtitle">NexifAI helps businesses streamline operations with Zoho implementation, Google Workspace setup, custom web and mobile applications, and AI-powered automation solutions.</p>
+                
+                <!-- Sleek Action Buttons -->
+                <div class="minimal-cta-row">
+                    <a href="{{ url_for('contact') }}" class="btn-solid">Book a Free Consultation →</a>
+                    <a href="{{ url_for('services') }}" class="btn-outline">Explore Our Services →</a>
+                </div>
+
+                <!-- Kept your conversion badges but styled them into sleek, clean plates -->
+                
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- SERVICES SECTION (AS SEEN IN IMAGE_0CA185.JPG) -->
+<!-- SERVICES SECTION (AS SEEN IN IMAGE_0CA185.JPG) -->
+<section class="services-section">
+    <div class="services-container">
+        
+        <!-- Section Header Info -->
+        <div class="services-header">
+            <span class="services-mini-tag">OUR SERVICES</span>
+            <h2 class="services-main-title">Digital Solutions to Grow Your Business</h2>
+        </div>
+        
+        <!-- Six-Card Grid System Matrix -->
+        <div class="services-grid">
+            
+            <!-- Card 1: Zoho Implementation -->
+            <!-- Card 1: Zoho Implementation -->
+            <div class="service-card">
+                <!-- ICON CONTAINER BELOW: SVG replaced with the official image link -->
+                <div class="card-left-icon icon-bg-blue">
+                    <img src="https://lirp.cdn-website.com/074762c5/dms3rep/multi/opt/zr-monochrome-white-640w.png" 
+                         alt="Zoho Logo" 
+                         style="width: 100%; height: 100%; object-fit: contain; padding: 4px; border-radius: 6px;">
+                </div>
+                <div class="card-right-content">
+                    <h3>Zoho Implementation</h3>
+                    <p>Complete Zoho setup, customization, automation, migration, and training to help your business manage sales, finance, operations, and customer relationships from one connected platform.</p>
+                    <a href="{{ url_for('zoho_services') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+                
+            
+
+            <!-- Card 2: Google Workspace -->
+            <div class="service-card" id="google-workspace">
+                <div class="card-left-icon icon-bg-white-border">
+                    <img src="https://static.vecteezy.com/system/resources/previews/013/948/549/non_2x/google-logo-on-transparent-white-background-free-vector.jpg" 
+                         alt="Zoho Logo" 
+                         style="width: 100%; height: 100%; object-fit: contain; padding: 4px; border-radius: 6px;">
+                </div>
+                <div class="card-right-content">
+                    <h3>Google Workspace Implementation</h3>
+                    <p>Secure and professional Google Workspace setup for business email, team collaboration, cloud storage, admin controls, and smooth daily communication.</p>
+                    <a href="{{ url_for('google_workspace') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+
+            <!-- Card 3: Custom Web App Development -->
+            <div class="service-card">
+                <div class="card-left-icon icon-bg-purple">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <div class="card-right-content">
+                    <h3>Custom Web Application Development</h3>
+                    <p>Scalable web applications built for your business workflows, including dashboards, portals, admin panels, API integrations, and secure backend systems.</p>
+                    <a href="{{ url_for('custom_web') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+
+            <!-- Card 4: Custom Mobile App Development -->
+            <div class="service-card">
+                <div class="card-left-icon icon-bg-green">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                </div>
+                <div class="card-right-content">
+                    <h3>Custom Mobile App Development</h3>
+                    <p>User-friendly mobile apps designed for customer engagement, internal operations, booking systems, service tracking, and business process automation.</p>
+                    <a href="{{ url_for('custom_mobile') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+
+            <!-- Card 5: AI Agents for Business -->
+            <div class="service-card">
+                <div class="card-left-icon icon-bg-orange">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 16v2m8-2v2"/></svg>
+                </div>
+                <div class="card-right-content">
+                    <h3>AI Agents for Business</h3>
+                    <p>Smart AI agents that automate repetitive tasks, answer customer queries, analyze data, support teams, and improve business decision-making.</p>
+                    <a href="{{ url_for('ai_agents') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+
+            <!-- Card 6: Business Process Automation -->
+            <div class="service-card">
+                <div class="card-left-icon icon-bg-teal">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </div>
+                <div class="card-right-content">
+                    <h3>Business Process Automation</h3>
+                    <p>Automation solutions that reduce manual work, connect business tools, improve accuracy, and help your team work faster with fewer errors.</p>
+                    <a href="{{ url_for('services') }}" class="card-learn-more">Learn more <span>→</span></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ABOUT SECTION (AS SEEN IN IMAGE_E16AA7.JPG) -->
+<section class="about-section">
+    <div class="about-container">
+        
+        <!-- Left Column: Content Narrative -->
+        <div class="about-content-col">
+            <span class="about-mini-tag">ABOUT NEXIFAI</span>
+            <h2 class="about-main-title">Helping Businesses<br>Work Smarter with Technology</h2>
+            
+            <p class="about-description">
+                NexifAI is a digital solutions company focused on helping businesses adopt the right technology for growth. We specialize in Zoho implementation, AI automation, Google Workspace, web applications, and mobile app development.
+            </p>
+            
+            <p class="about-description">
+                Our goal is simple: understand your business process, design the right digital solution, implement it properly, and support your team after launch.
+            </p>
+        </div>
+        
+        <!-- Right Column: Visual Composite Media -->
+        <div class="about-media-col">
+            <div class="image-wrapper">
+                <!-- Replace with your actual landscape or Singapore skyline asset pathway -->
+                <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=1000&auto=format&fit=crop" 
+                     alt="Singapore Skyline Landscape" 
+                     class="about-main-img">
+                
+                <!-- Floating Corner Accent Badge Box -->
+                
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- REFINED THIRD SECTION: HOW WE WORK (AS SEEN IN IMAGE_E0F1E4.PNG) -->
+<section class="process-section">
+    <div class="process-container">
+        
+        <!-- Header Section -->
+        <div class="process-header">
+            <span class="process-mini-tag">HOW WE WORK</span>
+            <h2 class="process-main-title">A Simple Process. Real Results.</h2>
+        </div>
+
+        <!-- Horizontal Workflow Container Timeline -->
+        <div class="process-timeline-flow">
+            
+            <!-- STEP 1: DISCOVERY -->
+            <div class="timeline-group">
+                <div class="timeline-icon-card icon-bg-soft-blue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <circle cx="11.5" cy="15.5" r="2.5"/>
+                        <path d="M16 20l-2-2"/>
+                    </svg>
+                </div>
+                <div class="timeline-content-block">
+                    <h3><span class="step-badge badge-blue">1</span> Discovery</h3>
+                    <p>We understand your business goals, current process, challenges, and software needs.</p>
+                </div>
+                <div class="timeline-connector-arrow">→</div>
+            </div>
+
+            <!-- STEP 2: SOLUTION DESIGN -->
+            <div class="timeline-group">
+                <div class="timeline-icon-card icon-bg-soft-green">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4z"/>
+                    </svg>
+                </div>
+                <div class="timeline-content-block">
+                    <h3><span class="step-badge badge-green">2</span> Solution Design</h3>
+                    <p>We prepare the right structure, workflow, automation plan, and integration approach.</p>
+                </div>
+                <div class="timeline-connector-arrow">→</div>
+            </div>
+
+            <!-- STEP 3: IMPLEMENTATION -->
+            <div class="timeline-group">
+                <div class="timeline-icon-card icon-bg-soft-purple">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                </div>
+                <div class="timeline-content-block">
+                    <h3><span class="step-badge badge-purple">3</span> Implementation</h3>
+                    <p>We configure Zoho, build applications, connect systems, migrate data, and test everything.</p>
+                </div>
+                <div class="timeline-connector-arrow">→</div>
+            </div>
+
+            <!-- STEP 4: TRAINING & SUPPORT -->
+            <div class="timeline-group">
+                <div class="timeline-icon-card icon-bg-soft-orange">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </div>
+                <div class="timeline-content-block">
+                    <h3><span class="step-badge badge-orange">4</span> Training & Support</h3>
+                    <p>We train your team, fix issues, improve workflows, and support your business after launch.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- FOURTH SECTION: WHY CHOOSE US INFINITE SLIDER (IMAGE_E0EADE.JPG) -->
+<section class="moving-section">
+    <div class="moving-section-header">
+        <span class="moving-mini-tag">WHY CHOOSE NEXIFAI</span>
+        <h2 class="moving-main-title">Built for Your Success</h2>
+    </div>
+
+    <!-- Outer Slider Window Container -->
+    <div class="marquee-window-container">
+        <div class="marquee-infinite-track">
+            
+            <!-- CARD 1: TAILORED SOLUTIONS -->
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-blue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="8.5" cy="7" r="4"/>
+                        <line x1="20" y1="8" x2="20" y2="14"/>
+                        <line x1="23" y1="11" x2="17" y2="11"/>
+                    </svg>
+                </div>
+                <h3>Tailored Solutions</h3>
+                <p>Every business works differently, so we design solutions based on your exact process, team structure, and growth goals.</p>
+            </div>
+
+            <!-- CARD 2: END-TO-END IMPLEMENTATION -->
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-green">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="8"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        <path d="M2 12h20"/>
+                    </svg>
+                </div>
+                <h3>End-to-End Implementation</h3>
+                <p>From consultation to setup, customization, integration, testing, training, and support, we handle the complete journey.</p>
+            </div>
+
+            <!-- CARD 3: FASTER TIME TO VALUE -->
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-purple">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                </div>
+                <h3>Faster Time to Value</h3>
+                <p>We focus on practical implementation that helps your team start using the system quickly and effectively.</p>
+            </div>
+
+            <!-- CARD 4: SECURITY FIRST -->
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-orange">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Security First</h3>
+                <p>We build with proper access control, data protection, secure integrations, and reliable system structure.</p>
+            </div>
+
+            <!-- ==========================================================================
+                 DUPLICATE TRACK CARDS BELOW (Ensures smooth, seamless loop transition)
+                 ========================================================================== -->
+            
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-blue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="8.5" cy="7" r="4"/>
+                        <line x1="20" y1="8" x2="20" y2="14"/>
+                        <line x1="23" y1="11" x2="17" y2="11"/>
+                    </svg>
+                </div>
+                <h3>Tailored Solutions</h3>
+                <p>Every business works differently, so we design solutions based on your exact process, team structure, and growth goals.</p>
+            </div>
+
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-green">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="8"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        <path d="M2 12h20"/>
+                    </svg>
+                </div>
+                <h3>End-to-End Implementation</h3>
+                <p>From consultation to setup, customization, integration, testing, training, and support, we handle the complete journey.</p>
+            </div>
+
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-purple">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                </div>
+                <h3>Faster Time to Value</h3>
+                <p>We focus on practical implementation that helps your team start using the system quickly and effectively.</p>
+            </div>
+
+            <div class="moving-card">
+                <div class="moving-icon-box icon-accent-orange">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Security First</h3>
+                <p>We build with proper access control, data protection, secure integrations, and reliable system structure.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- METRICS, FAQ, AND CTA SECTIONS (AS SEEN IN IMAGE_E00CED.JPG) -->
+
+<!-- SECTION A: SOLUTIONS & METRICS -->
+<section class="metrics-section">
+    <div class="metrics-container">
+        <span class="metrics-mini-tag">SOLUTIONS BUILT FOR REAL BUSINESS PROBLEMS</span>
+        
+        <div class="metrics-grid">
+            <!-- Metric Card 1 -->
+            <div class="metric-card metric-bg-blue">
+                <div class="metric-card-top">
+                    <div class="metric-icon stroke-blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                            <line x1="3" y1="10" x2="21" y2="10"/>
+                            <circle cx="12" cy="16" r="1"/>
+                        </svg>
+                    </div>
+                    <div class="metric-card-title">
+                        <h3>CRM Automation</h3>
+                        <p>Improved lead tracking, follow-ups, and sales visibility using Zoho CRM.</p>
+                    </div>
+                </div>
+                <div class="metric-stat text-blue">40%</div>
+                <div class="metric-label">Increase in lead conversion</div>
+            </div>
+
+            <!-- Metric Card 2 -->
+            <div class="metric-card metric-bg-green">
+                <div class="metric-card-top">
+                    <div class="metric-icon stroke-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <div class="metric-card-title">
+                        <h3>Finance Setup</h3>
+                        <p>Simplified invoicing, expense tracking, reports, and accounting workflows with Zoho Books.</p>
+                    </div>
+                </div>
+                <div class="metric-stat text-green">60%</div>
+                <div class="metric-label">Faster invoice processing</div>
+            </div>
+
+            <!-- Metric Card 3 -->
+            <div class="metric-card metric-bg-purple">
+                <div class="metric-card-top">
+                    <div class="metric-icon stroke-purple">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <div class="metric-card-title">
+                        <h3>AI Automation</h3>
+                        <p>Reduced repetitive manual tasks using AI agents and workflow automation.</p>
+                    </div>
+                </div>
+                <div class="metric-stat text-purple">70%</div>
+                <div class="metric-label">Reduction in manual tasks</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION B: FREQUENTLY ASKED QUESTIONS -->
+
+
+<!-- SECTION C: BLUE CTA STRIP BOX -->
+<section class="cta-strip-section">
+    <div class="cta-strip-container">
+        <div class="cta-left-content">
+            <div class="cta-round-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <polyline points="9 11 11 13 15 9"/>
+                </svg>
+            </div>
+            <div class="cta-text-wrapper">
+                <h2>Ready to Digitize Your Business Operations?</h2>
+                <p>Let's discuss your current process and identify how Zoho, AI, automation, or custom applications can help your business grow faster.</p>
+            </div>
+        </div>
+        <a href="{{ url_for('contact') }}" class="cta-action-button">
+            Book a Free Consultation <span>→</span>
+        </a>
+    </div>
+</section>
+<!-- FOOTER CONFIGURATION BLOCK (AS SEEN IN IMAGE_DFFEDE.PNG) -->
+<footer class="main-footer">
+    
+    <!-- Top Segment: Keep In Touch & Social Links -->
+    <div class="footer-social-strip">
+        <span class="social-mini-title">KEEP IN TOUCH</span>
+        <div class="social-icon-row">
+            <!-- Facebook Profile -->
+            <a href="https://facebook.com/yourprofile" target="_blank" aria-label="Follow NexifAI on Facebook" class="social-anchor">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                </svg>
+            </a>
+            <!-- YouTube Channel -->
+            <a href="https://youtube.com/yourchannel" target="_blank" aria-label="Subscribe to NexifAI on YouTube" class="social-anchor">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 10.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+            </a>
+            <!-- LinkedIn Profile -->
+            <a href="https://linkedin.com/company/yourprofile" target="_blank" aria-label="Connect with NexifAI on LinkedIn" class="social-anchor">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+            </a>
+            <!-- GitHub Profile -->
+            <a href="https://github.com/yourprofile" target="_blank" aria-label="Follow NexifAI on GitHub" class="social-anchor">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.0.069-.608.2.1 1.006.517 1.286 1.16 1.042.85 1.743 1.151 2.296.626 1.008-.137.646-.102.854-.217-.465-.083-.9-.268-1.236-.543-.88-.727-1.433-1.75-1.433-3.144 0-1.106.393-2.008 1.04-2.715-.1-.257-.45-1.286.1-2.677 0 0 .85-.272 2.785 1.039A9.541 9.541 0 0112 6.844c.85.004 1.705.115 2.504.337 1.933-1.311 2.782-1.04 2.782-1.04.55 1.391.2 2.32.1 2.577.648.707 1.038 1.609 1.038 2.715 0 1.398-.556 2.415-1.438 3.136-.316.26-.74.437-1.187.525.13.112.248.334.248.673 0 .487-.004.881-.004 1.001 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- Custom Wavy Visual Separator Line View -->
+    <div class="footer-wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1400,60 L1400,120 L0,120 Z" fill="#1e293b"></path>
+        </svg>
+    </div>
+
+    <!-- Bottom Segment: Multi-Column Navigation Links Grid -->
+    <!-- RESTRUCTURED LOWER FOOTER NAVIGATION GRID -->
+<!-- FINALIZED CONTENT FOOTER NAVIGATION GRID -->
+<div class="footer-links-grid">
+    <div class="footer-grid-container">
+        
+        <!-- COLUMN 1: ZOHO IMPLEMENTATION -->
+        <div class="footer-link-col">
+            <h3>Zoho Implementation</h3>
+            <ul>
+                <li><a href="{{ url_for('zoho_one') }}">Zoho One Implementation</a></li>
+                <li><a href="{{ url_for('zoho_books') }}">Zoho Books Implementation</a></li>
+                <li><a href="{{ url_for('zoho_crm') }}">Zoho CRM Implementation</a></li>
+                
+            </ul>
+        </div>
+
+        <!-- COLUMN 2: OTHER SERVICES -->
+        <div class="footer-link-col">
+            <h3>Other Services</h3>
+            <ul>
+                <li><a href="{{ url_for('google_workspace') }}">Google Workspace Implementation</a></li>
+                
+                <li><a href="{{ url_for('custom_web') }}">Custom Web Application</a></li>
+                <li><a href="{{ url_for('custom_mobile') }}">Custom Mobile App</a></li>
+                <li><a href="{{ url_for('ai_agents') }}">AI Agent Solutions</a></li>
+            </ul>
+        </div>
+
+        <!-- COLUMN 3: ABOUT US -->
+        <div class="footer-link-col">
+            <h3>About Us</h3>
+            <ul>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+</div>
+</footer>
+{% endblock %}

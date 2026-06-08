@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexifAI - Professional IT & AI Solutions</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('home') }}" class="logo">Nexif<span>AI</span></a>
+            <ul class="nav-links">
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                
+                <li class="dropdown">
+                    <a href="{{ url_for('services') }}" class="dropbtn">Services <span class="arrow">▼</span></a>
+                    <ul class="dropdown-content">
+                        <li class="dropdown-header">Zoho Implementation</li>
+                        <li><a href="{{ url_for('zoho_one') }}" class="indent-link">Zoho One</a></li>
+                        <li><a href="{{ url_for('zoho_books') }}" class="indent-link">Zoho Books</a></li>
+                        <li><a href="{{ url_for('zoho_crm') }}" class="indent-link">Zoho CRM</a></li>
+                        <li><a href="{{ url_for('zoho_creator_app') }}" class="indent-link">Zoho Creator App</a></li>
+                        
+                        <li class="dropdown-divider"></li>
+                        
+                        <li class="dropdown-header">Core Services</li>
+                        <li><a href="{{ url_for('google_workspace') }}">Google Workspace</a></li>
+                        <li><a href="{{ url_for('custom_web') }}">Custom Web Application</a></li>
+                        <li><a href="{{ url_for('custom_mobile') }}">Custom Mobile App</a></li>
+                        <li><a href="{{ url_for('ai_agents') }}">AI Agent Solutions</a></li>
+                    </ul>
+                </li>
+                
+                <li class="dropdown">
+                    <a href="{{ url_for('about') }}" class="dropbtn">About Us <span class="arrow">▼</span></a>
+                    <ul class="dropdown-content">
+                        <li><a href="{{ url_for('team') }}">Our Team</a></li>
+                    </ul>
+                </li>
+                
+                <li>
+                    <a href="{{ url_for('contact') }}">Contact Us</a>
+                </li>
+    
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 NexifAI. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
